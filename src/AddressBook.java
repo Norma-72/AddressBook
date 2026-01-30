@@ -46,11 +46,11 @@ public class AddressBook {
 
     public void create(String tel, String nombre) {
         contactos.put(tel, nombre);
-        save(); // Guardamos el cambio de inmediato
+        save();
     }
 
     public void delete(String tel) {
         contactos.remove(tel);
-        save(); // Guardamos el cambio
+        save();
     }
 }
